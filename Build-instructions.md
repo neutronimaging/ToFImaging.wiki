@@ -10,11 +10,12 @@ The _lmfit_ is C library available from [here](https://jugit.fz-juelich.de/mlz/l
 ## Build in QtCreator
 
 ## Build scripts
-The build script _build_all_ included in ToFImaging/build are setup to build the ToFImaging library including the imagingsuite dependencies and the external lmfit from scratch.
+The build script _build_all_ included in ToFImaging/build is setup to build the ToFImaging library including the imagingsuite dependencies and the external lmfit from scratch.
+
 It is possible to call the build scripts independently for each component:
 - imagingsuite/build/build_core_kipl
 - imagingsuite/build/core_algorithms
 - imagingsuite/build/build_lmfit (only relevant for unix systems)
 - ToFImaging/build_tofimagingalgorithms
 
-Call the build_all script all components in the right order.
+Call the build_all script to build all components in the right order.
