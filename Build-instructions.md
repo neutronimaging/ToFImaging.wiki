@@ -14,7 +14,7 @@ Building in Qt Creator is best done by creating a session including the required
 * ToF_ImagingAlgorithm
 
 ## Build external dependency with cmake
-* lmfit from imagingsuite/external/src/lmfit (only relevant for unix system)
+In unix systems, the lmfit has to be build using cmake, and changing the CMAKE_INSTALL_PREFIX so that the installation path matches the lib folder of the project (in /myuser/git/lib). 
 For windows system, the lmfit library is already included as pre-compiled binary.
 
 ## Build scripts
