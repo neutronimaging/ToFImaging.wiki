@@ -1,3 +1,3 @@
-# Dependecies
+## Dependecies
 
-# Build scripts
+## Build scripts
