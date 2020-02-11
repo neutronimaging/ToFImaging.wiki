@@ -2,6 +2,7 @@ After installing the build environment and libraries described in the [prerequis
 
 ## Dependencies
 The ToFImaging library currently depends on the imagingsuite library _kipl_ and _ImagingAlgorithms_, and from the external _lmfit_ library.
+Kipl and ImagingAlgorithms are part of the core components for the imagingsuite project
 
 ## Build from QtCreator
 
