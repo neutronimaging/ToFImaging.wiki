@@ -1,1 +1,2 @@
-This is my first sidebar
+* [Welcome]
+# Building and releasing
