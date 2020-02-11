@@ -11,9 +11,10 @@ The _lmfit_ is C library available from [here](https://jugit.fz-juelich.de/mlz/l
 Building in Qt Creator is best done by creating a session including the required projects. The following projects are needed:
 * kipl from imagingsuite
 * ImagingAlgorithms from imagingsuite
-* lmfit from imagingsuite/external/src/lmfit (only relevant for unix system)
 * ToF_ImagingAlgorithm
 
+## Build external dependency with cmake
+* lmfit from imagingsuite/external/src/lmfit (only relevant for unix system)
 For windows system, the lmfit library is already included as pre-compiled binary.
 
 ## Build scripts
