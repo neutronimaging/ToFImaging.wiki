@@ -8,6 +8,13 @@ _Kipl_ and _ImagingAlgorithms_ are part of the core components for the _imagings
 The _lmfit_ is C library available from [here](https://jugit.fz-juelich.de/mlz/lmfit), implementing the Levenberg-Marquardt least-squares minimization and curve fitting. A copy of the source code is copied in imagingsuite/external/src/lmfit . The building of this library is based on cmake.
 
 ## Build in QtCreator
+Building in Qt Creator is best done by creating a session including the required projects. The following projects are needed:
+* kipl from imagingsuite
+* ImagingAlgorithms from imagingsuite
+* lmfit from imagingsuite/external/src/lmfit (only relevant for unix system)
+* ToF_ImagingAlgorithm
+
+For windows system, the lmfit library is already included as pre-compiled binary.
 
 ## Build scripts
 The build scripts in ToFImaging/build are setup to build the ToFImaging library and call the build scripts for  the imagingsuite dependencies and the external lmfit from scratch.
