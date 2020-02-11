@@ -1,4 +1,4 @@
 * [Welcome](https://github.com/neutronimaging/ToFImaging/wiki)
 # Building and releasing
-* [Prerequisites]
+* [Prerequisites](https://github.com/neutronimaging/ToFImaging/wiki/Prerequisites)
 * [Build instructions]
