@@ -1,3 +1,5 @@
+After installing the build environment and libraries described in the [prerequisites for building](https://github.com/neutronimaging/imagingsuite/wiki/Prerequisites-for-building) for the _imagingsuite_, set the environment variable and install the dependencies described in the [build instructions](https://github.com/neutronimaging/imagingsuite/wiki/Build-instructions) for the _imagingsuite_.
+
 ## Dependencies
 The ToFImaging library currently depends on the imagingsuite library _kipl_ and _ImagingAlgorithms_, and from the external _lmfit_ library.
 
