@@ -1,1 +1,1 @@
-General pre-requisite for building, please follow the instructions for the [imagingsuite repository](https://github.com/neutronimaging/imagingsuite/wiki/Prerequisites-for-building)
+For the general pre-requisite for building, please follow the instructions for the [imagingsuite repository](https://github.com/neutronimaging/imagingsuite/wiki/Prerequisites-for-building)
