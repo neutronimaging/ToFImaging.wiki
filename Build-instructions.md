@@ -24,6 +24,6 @@ It is possible to call the build scripts independently for each component:
 - imagingsuite/build/build_core_kipl
 - imagingsuite/build/core_algorithms
 - imagingsuite/build/build_lmfit (only relevant for unix systems)
-- ToFImaging/build_tofimagingalgorithms
+- ToFImaging/build/build_tofimagingalgorithms
 
 The build_all script builds all components in the right order.
